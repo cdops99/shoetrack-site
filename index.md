@@ -10,4 +10,4 @@ I aim to reply within a few days. Please include your iOS version and a descript
 
 ## Privacy
 
-Read the [Privacy Policy](privacy).
+Read the [Privacy Policy](privacy.md).

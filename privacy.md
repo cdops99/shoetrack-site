@@ -1,6 +1,6 @@
 # ShoeTrack Privacy Policy
 
-_Last updated: December 21, 2026
+Last updated: December 21, 2026
 
 ShoeTrack is built to keep your information private. This policy explains what the app accesses and what happens to it.
 
